@@ -1,0 +1,27 @@
+# Core
+torch==2.7.1
+torchvision
+torchaudio
+
+# PyTorch Geometric
+torch-geometric>=2.5
+torch-scatter
+torch-sparse
+
+# Feature attribution
+captum>=0.7
+
+# LLM rule generation
+anthropic>=0.25
+
+# Data & ML utilities
+numpy>=2.0
+scikit-learn>=1.7
+scipy>=1.15
+
+# Visualisation (optional, for TSNE plots)
+matplotlib>=3.10
+
+# Config & I/O
+pyyaml>=6.0
+tqdm>=4.67
