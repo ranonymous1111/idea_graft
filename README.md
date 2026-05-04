@@ -59,8 +59,6 @@ results/
   ablation_csfps_full.json   13-dataset conf-weighted ablation results
   eval_package.json          34 NL rules ready for human evaluation
   human_eval_template.csv    Pre-filled CSV for annotators
-latex/
-  main.tex                   Paper (NeurIPS 2026)
 nl-rules.md                  Human evaluation protocol
 ```
 
